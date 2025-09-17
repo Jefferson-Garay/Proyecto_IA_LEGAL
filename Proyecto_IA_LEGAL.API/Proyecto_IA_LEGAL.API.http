@@ -1,0 +1,6 @@
+@Proyecto_IA_LEGAL.API_HostAddress = http://localhost:5139
+
+GET {{Proyecto_IA_LEGAL.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
