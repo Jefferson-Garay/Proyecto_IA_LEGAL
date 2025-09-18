@@ -1,13 +1,14 @@
 using Microsoft.EntityFrameworkCore;
 using Proyecto_IA_LEGAL.CORE.Infrastructure.Data;
 using Proyecto_IA_LEGAL.CORE.Core.Entities;
+using Proyecto_IA_LEGAL.CORE.Core.Interfaces;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
 namespace Proyecto_IA_LEGAL.CORE.Infrastructure.Repositories
 {
-    public class ContratoRepository
+    public class ContratoRepository : IContratoRepository
     {
         private readonly LegalAiContext _context;
 

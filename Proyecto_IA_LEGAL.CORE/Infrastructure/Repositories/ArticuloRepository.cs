@@ -7,10 +7,11 @@ using System.Diagnostics.Metrics;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using Proyecto_IA_LEGAL.CORE.Core.Interfaces;
 
 namespace Proyecto_IA_LEGAL.CORE.Infrastructure.Repositories
 {
-    public class ArticuloRepository
+    public class ArticuloRepository : IArticuloRepository
     {
         private readonly LegalAiContext _context;
 
